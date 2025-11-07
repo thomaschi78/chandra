@@ -52,3 +52,10 @@ Thumbs.db
 # Environment files
 .env
 .env.local
+
+# Data folder
+# Test files in data/ are tracked by default
+# Uncomment below to ignore specific patterns:
+# data/*.pdf
+# data/*.png
+# data/*.jpg

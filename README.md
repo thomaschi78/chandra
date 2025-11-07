@@ -76,6 +76,16 @@ Chandra generates:
 
 All organized in subdirectories within your specified output folder.
 
+## Testing
+
+The `data/` folder is provided for storing test files. Place your PDFs, images, or documents there for testing.
+
+```bash
+# Example: Process a test file
+source activate.sh
+chandra data/test.pdf ./output --method hf
+```
+
 ## Examples
 
 See [EXAMPLES.md](EXAMPLES.md) for detailed usage examples and tips.
